@@ -1,0 +1,4 @@
+*.log
+*.log.old
+pairs.db
+.DS_Store
